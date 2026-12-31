@@ -8,7 +8,7 @@
 window.SLIDESHOW_CONFIG = {
   appName: "Real Estate Photo Slideshow",
   imageOrder: "ascending",
-  scrollDurationSeconds: 350,
+  scrollDurationSeconds: 250,
   imageGapPx: 30,
   musicFile: "music/background.mp3",
   musicVolume: 1.0
