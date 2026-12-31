@@ -1,6 +1,6 @@
 
 /* Increase this version whenever you change app shell behavior. */
-var CACHE_NAME = "property-tv-v2";
+var CACHE_NAME = "property-tv-v3";
 
 var APP_SHELL = [
   "./",
