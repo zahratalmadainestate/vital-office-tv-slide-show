@@ -1,5 +1,5 @@
 
-var CACHE_NAME = "property-tv-v4";
+var CACHE_NAME = "property-tv-v5";
 
 var APP_SHELL = [
   "./",
