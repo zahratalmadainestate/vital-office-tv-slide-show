@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Automatic real estate property photo slideshow">
+  <title>Real Estate Photo Slideshow</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon-192.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="screen" aria-label="Property photo slideshow">
+    <div class="gallery-viewport">
+      <div class="gallery-track" id="galleryTrack"></div>
+    </div>
+    <div class="empty-state" id="emptyState" hidden>
+      Add numbered JPG or JPEG photos to the images folder.
+    </div>
+  </main>
+  <audio id="backgroundMusic" preload="none" loop playsinline></audio>
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
